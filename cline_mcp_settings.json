@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "my-mcp-server": {
+      "command": "/Users/zhaoqiang/Projects/AI/MCP-demo/.venv/bin/python",   # 此处使用本地虚拟环境的python,否则cline虽然识别到的mcp，但是连接异常
+      "args": [
+        "/Users/zhaoqiang/Projects/AI/MCP-demo/main.py"
+      ]
+    }
+  }
+}
